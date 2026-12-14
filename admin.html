@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin | Akmal AI 2026</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topbar">Tiket <b>Akmal AI 2026</b> sudah dibuka — 12 Desember 2026, Jakarta</div>
+<header class="site-header"><nav class="nav container" aria-label="Navigasi utama">
+  <a class="brand" href="index.html"><span class="brand-mark">A</span> Akmal AI<span class="brand-year">2026</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span></button>
+  <div class="nav-links" id="navLinks"><a href="index.html">Beranda</a><a href="acara.html">Informasi Acara</a><a href="daftar.html">Pendaftaran</a><a href="cek.html">Cek Tiket</a><a class="active" href="admin.html">Dashboard Admin</a><a class="btn btn-small btn-primary" href="daftar.html">Tambah Peserta</a></div>
+</nav></header>
+<main>
+  <section class="page-hero admin-hero"><div class="container"><h1>Dashboard Admin.</h1><p>Kelola data pendaftaran peserta Akmal AI 2026.</p></div></section>
+  <section class="section container" id="adminGate">
+    <div class="panel login-card"><h2>Masuk Admin</h2><p>Masukkan PIN admin. PIN demo: <b>technova26</b></p>
+      <form id="loginForm" novalidate><div class="form-group"><label for="pinInput">PIN admin</label><input id="pinInput" type="password" autocomplete="off" placeholder="Masukkan PIN"><small class="field-error" id="pinError"></small></div><button class="btn btn-primary btn-block" type="submit">Masuk</button></form></div>
+  </section>
+  <section class="section container hidden" id="adminContent">
+    <div class="admin-toolbar"><div><h2>Ringkasan data</h2></div><div class="toolbar-actions"><button class="btn btn-outline btn-small" id="exportCsv">Export CSV</button><button class="btn btn-outline btn-small" id="logoutBtn" type="button">Keluar</button></div></div>
+    <div class="dashboard-stats">
+      <article class="metric-card"><span>Total peserta</span><strong id="totalParticipants">0</strong><small>Seluruh pendaftaran</small></article>
+      <article class="metric-card"><span>Tiket Regular</span><strong id="regularCount">0</strong><small>Rp75.000 / tiket</small></article>
+      <article class="metric-card"><span>Tiket VIP</span><strong id="vipCount">0</strong><small>Rp150.000 / tiket</small></article>
+      <article class="metric-card"><span>Tiket VVIP</span><strong id="vvipCount">0</strong><small>Rp250.000 / tiket</small></article>
+      <article class="metric-card money"><span>Pendapatan (Lunas)</span><strong id="totalRevenue">Rp0</strong><small>Hanya tiket berstatus Lunas</small></article>
+    </div>
+    <div class="admin-table-panel panel">
+      <div class="table-heading"><div><h2>Data peserta</h2><p>Daftar peserta yang tersimpan pada browser ini.</p></div><span class="table-count" id="tableCount">0 data</span></div>
+      <div class="table-controls"><input type="search" id="participantSearch" placeholder="Cari nama, email, atau kode tiket..." aria-label="Cari peserta"><select id="ticketFilter" aria-label="Filter kategori tiket"><option value="all">Semua tiket</option><option value="Regular">Regular</option><option value="VIP">VIP</option><option value="VVIP">VVIP</option></select></div>
+      <div class="table-wrap"><table><thead><tr><th>Kode tiket</th><th>Peserta</th><th>Acara</th><th>Instansi</th><th>Kategori</th><th>Total</th><th>Pembayaran</th><th>Tanggal daftar</th><th>Aksi</th></tr></thead>
+<tbody id="participantTable"><tr><td colspan="9" class="empty-state">Belum ada peserta terdaftar.</td></tr></tbody></table></div>
+      <div class="table-footer"><span id="showingCount">Menampilkan 0 peserta</span><button class="text-danger" id="clearParticipants" type="button">Hapus semua data</button></div>
+    </div>
+    <p class="admin-disclaimer">Catatan: Dashboard ini merupakan simulasi front-end. Data hanya tersedia di LocalStorage browser yang digunakan, bukan database server bersama.</p>
+  </section>
+</main>
+<footer class="footer"><div class="container">
+  <div class="footer-top">
+    <div><a class="brand" href="index.html"><span class="brand-mark">A</span> Akmal AI<span class="brand-year">2026</span></a><p>Seminar Nasional Teknologi dan Inovasi Digital. Satu hari, banyak wawasan.</p></div>
+    <div><h4>Menu</h4><div class="footer-links"><a href="index.html">Beranda</a><a href="acara.html">Informasi Acara</a><a href="daftar.html">Pendaftaran</a></div></div>
+    <div><h4>Detail</h4><div class="footer-links"><span>12 Desember 2026</span><span>Auditorium Nusantara, Jakarta</span><a href="admin.html">Dashboard Admin</a></div></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Akmal AI. Seminar Nasional Teknologi.</span><span>Prototipe UAS — pembayaran bersifat simulasi.</span></div>
+</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="assets/js/app.js"></script>
+</body></html>

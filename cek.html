@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cek Tiket | Akmal AI 2026</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topbar">Tiket <b>Akmal AI 2026</b> sudah dibuka — 12 Desember 2026, Jakarta</div>
+<header class="site-header"><nav class="nav container" aria-label="Navigasi utama">
+  <a class="brand" href="index.html"><span class="brand-mark">A</span> Akmal AI<span class="brand-year">2026</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span></button>
+  <div class="nav-links" id="navLinks"><a href="index.html">Beranda</a><a href="acara.html">Informasi Acara</a><a href="daftar.html">Pendaftaran</a><a class="active" href="cek.html">Cek Tiket</a><a href="admin.html">Dashboard Admin</a><a class="btn btn-small btn-primary" href="daftar.html">Pesan Tiket</a></div>
+</nav></header>
+<main>
+  <section class="page-hero"><div class="container"><h1>Cek Tiket.</h1><p>Masukkan kode e-ticket untuk memastikan tiketmu valid. Simulasi check-in di lokasi acara.</p></div></section>
+  <section class="section container">
+    <div class="panel login-card check-card">
+      <h2>Validasi kode tiket</h2>
+      <p>Gunakan kode yang tertera pada e-ticket pendaftaran.</p>
+      <form id="checkForm" class="check-form"><input id="checkCode" type="text" placeholder="Contoh: TN-123456" autocomplete="off" required aria-label="Kode tiket"><button class="btn btn-primary" type="submit">Cek Tiket</button></form>
+      <div id="checkResult" class="hidden" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container">
+  <div class="footer-top">
+    <div><a class="brand" href="index.html"><span class="brand-mark">A</span> Akmal AI<span class="brand-year">2026</span></a><p>Seminar Nasional Teknologi dan Inovasi Digital. Satu hari, banyak wawasan.</p></div>
+    <div><h4>Menu</h4><div class="footer-links"><a href="index.html">Beranda</a><a href="acara.html">Informasi Acara</a><a href="daftar.html">Pendaftaran</a></div></div>
+    <div><h4>Detail</h4><div class="footer-links"><span>12 Desember 2026</span><span>Auditorium Nusantara, Jakarta</span><a href="admin.html">Dashboard Admin</a></div></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Akmal AI. Seminar Nasional Teknologi.</span><span>Prototipe UAS — pembayaran bersifat simulasi.</span></div>
+</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body></html>

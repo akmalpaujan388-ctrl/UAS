@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran & Tiket | Akmal AI 2026</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topbar">Tiket <b>Akmal AI 2026</b> sudah dibuka — 12 Desember 2026, Jakarta</div>
+<header class="site-header"><nav class="nav container" aria-label="Navigasi utama">
+  <a class="brand" href="index.html"><span class="brand-mark">A</span> Akmal AI<span class="brand-year">2026</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span></button>
+  <div class="nav-links" id="navLinks"><a href="index.html">Beranda</a><a href="acara.html">Informasi Acara</a><a class="active" href="daftar.html">Pendaftaran</a><a href="cek.html">Cek Tiket</a><a href="admin.html">Dashboard Admin</a><a class="btn btn-small btn-primary" href="daftar.html">Pesan Tiket</a></div>
+</nav></header>
+<main>
+  <section class="page-hero"><div class="container"><h1>Daftar & Pesan Tiket.</h1><p>Isi data dengan benar untuk mendapatkan bukti pendaftaran seminar.</p></div></section>
+  <section class="section container registration-layout" id="registrationSection">
+    <div class="form-panel panel">
+      <div class="form-heading"><h2>Data peserta</h2><span class="step-label">01 / 01</span></div>
+      <div id="formAlert" class="alert hidden" role="alert"></div>
+      <form id="registrationForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group full"><label for="eventSelect">Pilih acara <span>*</span></label><select id="eventSelect" name="eventSelect" required>
+            <option value="technova">Akmal AI 2026 — 12 Desember 2026</option>
+            <option value="ai-workshop">AI Innovation Workshop — 19 Desember 2026</option>
+            <option value="cyber-webinar">Cyber Security Awareness — 16 Januari 2027</option>
+            <option value="digital-talkshow">Digital Business & Startup — 30 Januari 2027</option>
+          </select></div>
+          <div class="form-group full"><label for="fullName">Nama lengkap <span>*</span></label><input id="fullName" name="fullName" type="text" placeholder="Masukkan nama lengkap" required minlength="3"><small class="field-error" id="nameError"></small></div>
+          <div class="form-group"><label for="email">Alamat email <span>*</span></label><input id="email" name="email" type="email" placeholder="nama@email.com" required><small class="field-error" id="emailError"></small></div>
+          <div class="form-group"><label for="phone">Nomor WhatsApp <span>*</span></label><input id="phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" required><small class="field-error" id="phoneError"></small></div>
+          <div class="form-group"><label for="institution">Asal instansi <span>*</span></label><input id="institution" name="institution" type="text" placeholder="Universitas / perusahaan" required><small class="field-error" id="institutionError"></small></div>
+          <div class="form-group"><label for="occupation">Status peserta</label><select id="occupation" name="occupation"><option>Mahasiswa</option><option>Pelajar</option><option>Umum</option><option>Profesional</option></select></div>
+        </div>
+        <div class="form-divider"></div>
+        <div class="form-group"><label>Pilih kategori tiket <span>*</span></label>
+          <div class="ticket-options">
+            <label class="ticket-option"><input type="radio" name="ticket" value="Regular" data-price="75000" checked><span class="ticket-option-content"><b>Regular</b><small>E-certificate & seminar kit</small><strong>Rp75.000</strong></span></label>
+            <label class="ticket-option"><input type="radio" name="ticket" value="VIP" data-price="150000"><span class="ticket-option-content"><b>VIP</b><small>Regular benefit + seat priority</small><strong>Rp150.000</strong></span></label>
+            <label class="ticket-option"><input type="radio" name="ticket" value="VVIP" data-price="250000"><span class="ticket-option-content"><b>VVIP</b><small>VIP benefit + exclusive session</small><strong>Rp250.000</strong></span></label>
+          </div>
+        </div>
+        <div class="form-group consent"><label><input type="checkbox" id="agreement" required> Saya menyatakan data yang diisi benar dan menyetujui ketentuan pendaftaran.</label><small class="field-error" id="agreementError"></small></div>
+        <button class="btn btn-primary btn-block btn-large" type="submit">Konfirmasi Pendaftaran</button>
+        <p class="form-note">* Pembayaran pada versi demo ini disimulasikan. Tidak ada transaksi uang sungguhan.</p>
+      </form>
+    </div>
+    <aside class="order-summary panel">
+      <img class="summary-poster" id="summaryPoster" src="assets/img/poster-technova.svg" alt="Poster acara terpilih">
+      <h3>Ringkasan pesanan</h3>
+      <div class="summary-event"><div class="summary-logo">A</div><div><b id="summaryEventName">Akmal AI 2026</b><small id="summaryEventType">Seminar Nasional</small></div></div>
+      <div class="summary-line"><span>Tanggal</span><b id="summaryEventDate">12 Desember 2026</b></div>
+      <div class="summary-line"><span>Waktu / lokasi</span><b id="summaryEventInfo">08.00–17.00 WIB • Jakarta</b></div>
+      <div class="summary-line"><span>Kategori</span><b id="summaryTicket">Regular</b></div>
+      <div class="summary-line"><span>Sisa tiket</span><b id="summaryQuota">-</b></div>
+      <div class="summary-total"><span>Total pembayaran</span><strong id="summaryPrice">Rp75.000</strong></div>
+      <div class="secure-note">Data pendaftaran tersimpan secara lokal pada browser perangkat ini.</div>
+    </aside>
+  </section>
+  <section class="section container hidden" id="ticketResult">
+    <div class="ticket-success panel">
+      <div class="success-icon" aria-hidden="true"></div>
+      <h2>Pendaftaran berhasil.</h2>
+      <p>Simpan kode tiket berikut sebagai bukti pendaftaran seminar.</p>
+      <div class="generated-ticket"><div><small>Akmal AI 2026 • E-TICKET</small><strong id="ticketCode">TN-000000</strong><span id="ticketName">Nama Peserta</span></div><div class="qr-box" id="ticketQR" aria-label="QR code tiket"></div></div>
+      <div class="ticket-result-details" id="ticketDetails"></div>
+      <div class="hero-actions"><button class="btn btn-primary" id="printTicket" type="button">Cetak E-Ticket</button><a class="btn btn-outline" href="admin.html">Lihat Dashboard Admin</a></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container">
+  <div class="footer-top">
+    <div><a class="brand" href="index.html"><span class="brand-mark">A</span> Akmal AI<span class="brand-year">2026</span></a><p>Seminar Nasional Teknologi dan Inovasi Digital. Satu hari, banyak wawasan.</p></div>
+    <div><h4>Menu</h4><div class="footer-links"><a href="index.html">Beranda</a><a href="acara.html">Informasi Acara</a><a href="daftar.html">Pendaftaran</a></div></div>
+    <div><h4>Detail</h4><div class="footer-links"><span>12 Desember 2026</span><span>Auditorium Nusantara, Jakarta</span><a href="admin.html">Dashboard Admin</a></div></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Akmal AI. Seminar Nasional Teknologi.</span><span>Prototipe UAS — pembayaran bersifat simulasi.</span></div>
+</div></footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="assets/js/qrcode.js"></script>
+<script src="assets/js/app.js"></script>
+</body></html>
